@@ -1,0 +1,76 @@
+/* Typography Utility Classes */
+
+h1, .hero-heading {
+  font-family: var(--font-hero);
+  font-weight: 400;
+  text-transform: uppercase;
+  line-height: 0.9;
+  letter-spacing: 2px;
+  font-size: clamp(3rem, 8vw, 7.5rem);
+  margin-bottom: var(--spacing-md);
+}
+
+h2, .section-title {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.1;
+  margin-bottom: var(--spacing-sm);
+  text-transform: uppercase;
+  letter-spacing: -0.5px;
+}
+
+h3, .card-title {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  margin-bottom: var(--spacing-sm);
+}
+
+h4 {
+  font-family: var(--font-heading);
+  font-weight: 600;
+  font-size: 1.25rem;
+  margin-bottom: var(--spacing-xs);
+}
+
+p {
+  margin-bottom: var(--spacing-md);
+  color: var(--text-secondary);
+}
+
+.text-large {
+  font-size: 1.25rem;
+}
+
+.text-small {
+  font-size: 0.875rem;
+}
+
+/* Text Gradients */
+.text-gradient-lime-cyan {
+  background: linear-gradient(90deg, var(--lime), var(--cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-gradient-pink-orange {
+  background: linear-gradient(90deg, var(--hot-pink), var(--orange));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-lime { color: var(--lime); }
+.text-cyan { color: var(--cyan); }
+.text-pink { color: var(--hot-pink); }
+.text-orange { color: var(--orange); }
+.text-purple { color: var(--purple); }

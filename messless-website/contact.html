@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - MESSLESS</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container flex justify-between items-center">
+            <a href="index.html" class="nav-brand text-gradient-lime-cyan">MESSLESS</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="features.html" class="nav-link">Features</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="case-studies.html" class="nav-link">Case Studies</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="Toggle menu"><i>☰</i></button>
+        </div>
+    </nav>
+
+    <header class="section hero-section" style="min-height: 100vh;">
+        <div class="container">
+            <div class="grid grid-2 items-center gap-xl">
+                <div class="reveal-left">
+                    <h1 class="hero-heading">GET STARTED IN <span class="text-gradient-lime-cyan">60 SECONDS</span></h1>
+                    <p class="text-large mb-lg">Join 50+ hostels already saving money and reducing waste with MESSLESS. No credit card required for the 14-day trial.</p>
+                    
+                    <div class="mb-md flex items-center gap-sm">
+                        <div class="icon-wrap text-lime mb-0" style="width: 32px; height: 32px; font-size: 1rem;">📧</div>
+                        <span>hello@messless.com</span>
+                    </div>
+                    <div class="mb-md flex items-center gap-sm">
+                        <div class="icon-wrap text-pink mb-0" style="width: 32px; height: 32px; font-size: 1rem;">📞</div>
+                        <span>+91 98765 43210</span>
+                    </div>
+                </div>
+
+                <div class="reveal-right">
+                    <div class="glass-card form-container" style="background: rgba(10, 10, 15, 0.8);">
+                        <h3 class="mb-md text-center">Start Your Free Trial</h3>
+                        
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <label class="form-label">Hostel Name *</label>
+                                <input type="text" class="form-control" required placeholder="Sky High Hostel">
+                            </div>
+                            <div class="grid grid-2" style="gap: var(--spacing-sm);">
+                                <div class="form-group">
+                                    <label class="form-label">Admin Email *</label>
+                                    <input type="email" class="form-control" required placeholder="admin@hostel.com">
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Phone Number *</label>
+                                    <input type="tel" class="form-control" required placeholder="9876543210" minlength="10">
+                                </div>
+                            </div>
+                            <div class="grid grid-2" style="gap: var(--spacing-sm);">
+                                <div class="form-group">
+                                    <label class="form-label">Number of Students</label>
+                                    <select class="form-control">
+                                        <option value="1-50">1 - 50</option>
+                                        <option value="51-200">51 - 200</option>
+                                        <option value="201-500">201 - 500</option>
+                                        <option value="500+">500+</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label">Preferred Language</label>
+                                    <select class="form-control">
+                                        <option value="English">English</option>
+                                        <option value="Hindi">Hindi</option>
+                                        <option value="Tamil">Tamil</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">Message (Optional)</label>
+                                <textarea class="form-control" placeholder="Any specific requirements?"></textarea>
+                            </div>
+                            <div class="form-group flex items-center gap-sm" style="margin-bottom: var(--spacing-lg);">
+                                <input type="checkbox" required id="terms" style="width: 18px; height: 18px;">
+                                <label for="terms" class="text-small text-muted">I agree to the Terms and Privacy Policy.</label>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-full animate-pulse">Submit Request</button>
+                        </form>
+
+                        <div class="success-message text-center" style="display: none; padding: 2rem 0;">
+                            <div class="text-lime mb-md" style="font-size: 4rem;">✅</div>
+                            <h3 class="text-lime mb-sm">Great! You're on the list.</h3>
+                            <p class="text-muted mb-lg">Check your email for the next steps to access your dashboard.</p>
+                            <a href="index.html" class="btn btn-outline">Back to Home</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>

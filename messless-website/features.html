@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Features - MESSLESS Management System</title>
+    <meta name="description" content="Discover all the powerful features of MESSLESS: AI Menu Planning, Real-time tracking, Waste Reduction Analytics, and more.">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2" style="background: var(--purple);"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container flex justify-between items-center">
+            <a href="index.html" class="nav-brand text-gradient-lime-cyan">MESSLESS</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="features.html" class="nav-link active">Features</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="case-studies.html" class="nav-link">Case Studies</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="mobile-cta"><a href="contact.html" class="btn btn-primary animate-pulse">Start Free Trial</a></li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary animate-pulse desktop-cta" style="display: none;">Start Free Trial</a>
+            <button class="menu-toggle" aria-label="Toggle menu"><i>☰</i></button>
+        </div>
+    </nav>
+    <style>
+      @media (min-width: 768px) {
+        .desktop-cta { display: inline-flex !important; }
+        .mobile-cta { display: none; }
+      }
+    </style>
+
+    <!-- Page Hero -->
+    <header class="section hero-section" style="min-height: 50vh; align-items: flex-end; padding-bottom: var(--spacing-xl);">
+        <div class="container text-center">
+            <h1 class="hero-heading reveal-up">SEE EVERY FEATURE <span class="text-gradient-lime-cyan">IN DETAIL</span></h1>
+            <p class="text-large reveal-fade delay-100 max-w-lg mx-auto">Everything you need to run a modern, efficient, and student-loved hostel mess.</p>
+        </div>
+    </header>
+
+    <!-- Features Deep Dive -->
+    <!-- Feature 1 -->
+    <section class="section">
+        <div class="container">
+            <div class="grid grid-2 items-center gap-lg">
+                <div class="reveal-left">
+                    <div class="badge badge-lime mb-md">Core Feature</div>
+                    <h2 class="section-title text-lime">Real-time Attendance Tracking</h2>
+                    <p class="text-large mb-md">Say goodbye to paper registers. Know exactly who ate what, when.</p>
+                    <ul style="list-style: none; margin-bottom: var(--spacing-lg);">
+                        <li class="mb-sm">✅ QR code check-in via student phones</li>
+                        <li class="mb-sm">✅ Manual overriding by staff</li>
+                        <li class="mb-sm">✅ Instant syncing across all devices</li>
+                        <li class="mb-sm">✅ Fraud prevention alerts</li>
+                    </ul>
+                    <a href="contact.html" class="btn btn-outline">See it in action</a>
+                </div>
+                <div class="glass-card reveal-right" style="height: 400px; display: flex; align-items: center; justify-content: center; background: rgba(200,241,53,0.05); border-color: rgba(200,241,53,0.2);">
+                    <div class="text-center">
+                        <span style="font-size: 4rem;">📱</span>
+                        <h3 class="mt-sm text-lime">QR Scanner UI</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature 2 -->
+    <section class="section" style="background: rgba(0,0,0,0.3);">
+        <div class="container">
+            <div class="grid grid-2 items-center gap-lg">
+                <div class="glass-card reveal-left order-2-mobile" style="height: 400px; display: flex; align-items: center; justify-content: center; background: rgba(0,245,255,0.05); border-color: rgba(0,245,255,0.2);">
+                    <div class="text-center">
+                        <span style="font-size: 4rem;">🤖</span>
+                        <h3 class="mt-sm text-cyan">AI Menu Suggestions</h3>
+                    </div>
+                </div>
+                <div class="reveal-right order-1-mobile">
+                    <h2 class="section-title text-cyan">Intelligent Menu Management</h2>
+                    <p class="text-large mb-md">Let data drive your menu planning. Our AI analyzes feedback and cost to suggest the perfect weekly meals.</p>
+                    <ul style="list-style: none; margin-bottom: var(--spacing-lg);">
+                        <li class="mb-sm">🍽️ Visual calendar planner</li>
+                        <li class="mb-sm">🍽️ Popularity prediction</li>
+                        <li class="mb-sm">🍽️ Cost-per-meal estimation</li>
+                        <li class="mb-sm">🍽️ Nutritional balancing</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- More Features Overview Grid -->
+    <section class="section">
+        <div class="container">
+            <h2 class="text-center mb-xl">MORE POWERFUL TOOLS</h2>
+            <div class="grid grid-3">
+                <div class="glass-card reveal-up delay-100">
+                    <div class="icon-wrap text-orange">⭐</div>
+                    <h3 class="card-title text-orange">Student Feedback Loop</h3>
+                    <p>Collect 1-5 star ratings after every meal. Instantly know what needs improvement with AI sentiment analysis on comments.</p>
+                </div>
+                <div class="glass-card reveal-up delay-200">
+                    <div class="icon-wrap text-lime">♻️</div>
+                    <h3 class="card-title text-lime">Food Waste Reduction</h3>
+                    <p>Track actual vs prepared food. Spot trends and adjust purchasing to save up to 40% on grocery bills.</p>
+                </div>
+                <div class="glass-card reveal-up delay-300">
+                    <div class="icon-wrap text-purple">📊</div>
+                    <h3 class="card-title text-purple">Advanced Analytics</h3>
+                    <p>Beautiful dashboards for admins. Export reports for management with one click. Real-time ROI tracking.</p>
+                </div>
+                <div class="glass-card reveal-up delay-100">
+                    <div class="icon-wrap text-pink">📱</div>
+                    <h3 class="card-title text-pink">Mobile App Options</h3>
+                    <p>Native iOS and Android apps available for students with push notifications for menu changes and special dinners.</p>
+                </div>
+                <div class="glass-card reveal-up delay-200">
+                    <div class="icon-wrap text-orange">💪</div>
+                    <h3 class="card-title text-orange">Nutritionist Integration</h3>
+                    <p>Automatically calculate calories and macros. Tag allergens (nuts, dairy, gluten) to keep students safe.</p>
+                </div>
+                <div class="glass-card reveal-up delay-300">
+                    <div class="icon-wrap text-cyan">🌍</div>
+                    <h3 class="card-title text-cyan">Multi-language Support</h3>
+                    <p>Available in English, Hindi, Tamil, Telugu, Kannada, and Marathi. Ensuring local staff can use it easily.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="section" style="background: var(--darker); border-top: 1px solid var(--border); padding-bottom: 2rem;">
+        <div class="container text-center text-small text-muted">
+            <p>&copy; 2026 MESSLESS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+    <style>
+        @media (max-width: 768px) {
+            .order-1-mobile { order: -1; }
+            .order-2-mobile { order: 2; }
+        }
+    </style>
+</body>
+</html>

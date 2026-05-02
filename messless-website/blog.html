@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - MESSLESS</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <div class="bg-blobs">
+        <div class="blob blob-2" style="background: var(--cyan);"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container flex justify-between items-center">
+            <a href="index.html" class="nav-brand text-gradient-lime-cyan">MESSLESS</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="features.html" class="nav-link">Features</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="case-studies.html" class="nav-link">Case Studies</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li class="mobile-cta"><a href="contact.html" class="btn btn-primary animate-pulse">Start Free Trial</a></li>
+            </ul>
+            <a href="contact.html" class="btn btn-primary animate-pulse desktop-cta" style="display: none;">Start Free Trial</a>
+            <button class="menu-toggle" aria-label="Toggle menu"><i>☰</i></button>
+        </div>
+    </nav>
+    <style>
+      @media (min-width: 768px) {
+        .desktop-cta { display: inline-flex !important; }
+        .mobile-cta { display: none; }
+      }
+    </style>
+
+    <header class="section hero-section" style="min-height: 40vh; align-items: flex-end; padding-bottom: var(--spacing-xl);">
+        <div class="container text-center">
+            <h1 class="hero-heading reveal-up">LATEST FROM THE <span class="text-cyan">BLOG</span></h1>
+            <p class="text-large reveal-fade delay-100 max-w-lg mx-auto">Tips, tricks, and insights on managing modern hostel facilities.</p>
+        </div>
+    </header>
+
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="grid grid-3">
+                
+                <!-- Blog 1 -->
+                <div class="glass-card reveal-up delay-100 p-0 overflow-hidden flex flex-col">
+                    <div style="height: 200px; background: rgba(200,241,53,0.1); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: center;">
+                        <span style="font-size: 4rem;">🌱</span>
+                    </div>
+                    <div class="p-md flex-col" style="flex: 1;">
+                        <div class="badge badge-lime mb-sm">Sustainability</div>
+                        <h3 class="card-title text-lime">How to Reduce Food Waste by 40%</h3>
+                        <p class="text-small text-muted mb-md">A practical guide to estimating portions, tracking waste, and saving money in your mess kitchen.</p>
+                        <a href="#" class="text-cyan font-bold mt-auto" style="font-family: var(--font-heading);">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Blog 2 -->
+                <div class="glass-card reveal-up delay-200 p-0 overflow-hidden flex flex-col">
+                    <div style="height: 200px; background: rgba(0,245,255,0.1); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: center;">
+                        <span style="font-size: 4rem;">🤖</span>
+                    </div>
+                    <div class="p-md flex-col" style="flex: 1;">
+                        <div class="badge badge-cyan mb-sm">Technology</div>
+                        <h3 class="card-title text-cyan">AI Menu Planning: The Future of Hostel Cooking</h3>
+                        <p class="text-small text-muted mb-md">Discover how algorithms can predict what students want to eat, reducing complaints entirely.</p>
+                        <a href="#" class="text-cyan font-bold mt-auto" style="font-family: var(--font-heading);">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Blog 3 -->
+                <div class="glass-card reveal-up delay-300 p-0 overflow-hidden flex flex-col">
+                    <div style="height: 200px; background: rgba(255,60,172,0.1); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: center;">
+                        <span style="font-size: 4rem;">⭐</span>
+                    </div>
+                    <div class="p-md flex-col" style="flex: 1;">
+                        <div class="badge badge-pink mb-sm">Operations</div>
+                        <h3 class="card-title text-pink">Student Satisfaction Secrets</h3>
+                        <p class="text-small text-muted mb-md">Why transparent feedback loops are the easiest way to increase student retention in your hostel.</p>
+                        <a href="#" class="text-cyan font-bold mt-auto" style="font-family: var(--font-heading);">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Blog 4 -->
+                <div class="glass-card reveal-up delay-100 p-0 overflow-hidden flex flex-col">
+                    <div style="height: 200px; background: rgba(255,107,53,0.1); border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: center;">
+                        <span style="font-size: 4rem;">💰</span>
+                    </div>
+                    <div class="p-md flex-col" style="flex: 1;">
+                        <div class="badge" style="background: rgba(255,107,53,0.2); color: var(--orange); margin-bottom: 8px;">Finance</div>
+                        <h3 class="card-title text-orange">Cost Breakdown: Is Your Mess Profitable?</h3>
+                        <p class="text-small text-muted mb-md">We analyze the hidden costs of running a hostel mess and where you are likely bleeding money.</p>
+                        <a href="#" class="text-cyan font-bold mt-auto" style="font-family: var(--font-heading);">Read More →</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="section" style="background: var(--darker); border-top: 1px solid var(--border); padding-bottom: 2rem;">
+        <div class="container text-center text-small text-muted">
+            <p>&copy; 2026 MESSLESS. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
